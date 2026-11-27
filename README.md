@@ -17,6 +17,8 @@ Tema: Student Data (`/students`)
 3. Server berjalan di http://localhost:3000
 
 ## Daftar Route
+(bisa menggunakan thunder client)
+
 1. GET / — Pesan sambutan berisi nama dan tema (200)
 
 2. GET /students — Menampilkan seluruh data mahasiswa (200)
